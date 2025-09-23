@@ -1,0 +1,1 @@
+I have been using Git all throughout college, and it is great to know that it is implemented in the real world. In my MIS 333K project, we had to use data version control meathods to make sure we did it right. IN the end, good practice meant, that wekept good track of our project. 
