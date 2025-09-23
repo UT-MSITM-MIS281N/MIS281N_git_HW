@@ -1,0 +1,1 @@
+I found it interesting from the article that data version control can use hooks to enforce rules before commits or merges, ensuring only secure and compliant data makes it into production. The part about retention policies (TTL) also stood out, since automatically deleting old versions not only saves storage but also reduces the risk of sensitive data exposure.
