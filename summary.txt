@@ -1,0 +1,3 @@
+I found the practice of branching and merging data the most interesting. I've only used Git for version control on
+source code for projects and never gave much thought to being able to create test enviornments for datasets that
+can be merged back into the production branch.
