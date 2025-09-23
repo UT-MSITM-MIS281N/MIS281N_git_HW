@@ -1,0 +1,6 @@
+Data Management - Homework 4
+Dr. Randi R .Ludwig
+Minuk Choi
+mc79857
+
+This article explains every important factors about Data Version Control(DVC). Especially, I most liked the explanation of reason why data versioning matters. The article said, 'Data versioning matters because, like source code, data changes over time, and without versioning reproducibility, auditing, and collaboration are difficult, while proper version control provides visibility, traceability, and safer lifecyle management through branching, commits, and rollbacks.'
