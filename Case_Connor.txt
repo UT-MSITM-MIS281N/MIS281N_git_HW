@@ -1,0 +1,2 @@
+I was most interested in the metadata approach (Versioning approach 2) that adds valid_from and valid_to columns so every change creates a new row and lets you query the table as it existed at a specific time. 
+It is storage efficient for tabular data and great for time travel, but it can slow queries as tables grow and does not work for semi structured or unstructured data.
