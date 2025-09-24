@@ -1,0 +1,1 @@
+Having past experience with Github, I already knew the main benefits of data versioning control, but there were some new things I had learned. I wasn't aware that Github had hooks that allowed users to automate things within the development lifecycle. It seems like it would be very useful in a large team where there are often deployments.
