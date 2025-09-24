@@ -1,0 +1,4 @@
+I liked how this article explained that data version control systems are 
+important to help us keep tracking of how the project was updated over time. It 
+help reduces the cost of error and ensures data can be tested with different 
+model versions to increase efficiency. 
