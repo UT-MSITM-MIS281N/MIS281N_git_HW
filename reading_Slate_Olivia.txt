@@ -1,0 +1,5 @@
+#Olivia Slate HW 4 Git PR Reading lakesfs.io "9 Data Version Control Best Practices: Ensuring Accurate and Reliable Data Quality"
+
+I thought this article was interesting specifically because of the topics discussed in #6: Automating data version control processes using hook. Whenever I thought of committing and merging, I wouldn't think to use 
+something such as hook with pre-merge or pre-commit events. I always thought it was easier just to commit and merge to the main branch but hooks really are crucial in that they make sure everything will run smoothly
+before execution and that final pull. It is good to have a feature like this because it prevents future errors in pulling data. 
