@@ -1,0 +1,3 @@
+I think it was interesting that there are many various data versioning tools and solutions. There is not a "one size fits all" approach and solutions can be built with the tools an 
+enterprise most needs int their solution to best fit their needs. I think it is also important to mention and note that data is constantly evolving and changing as well as its size
+which is a best practice that I think is the most important
