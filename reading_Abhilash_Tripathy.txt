@@ -1,0 +1,1 @@
+One interesting aspect of this article is how it draws a parallel between traditional VCS used for code like git and need for similar practices in managing evolving data within pipelines, data lakes, and machine learning projects.
