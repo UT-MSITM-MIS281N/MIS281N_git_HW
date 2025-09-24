@@ -1,0 +1,2 @@
+It really drove home the point that in a world where data is constantly changing, having a clear, reproducible history is essential for everything from debugging to collaboration.
+The one best practice that resonated most with me was using commits to create immutable checkpoints. This concept of a permanent, unchangeable snapshot of your data at a specific moment in time is a powerful idea. It's like a time machine for your datasets, making it so much easier to track changes, troubleshoot issues, and ensure everyone is working with the exact same version of the data.
