@@ -1,0 +1,1 @@
+I liked how the article stressed the importance of treating data like code and showed how practices such as branching and retention policies can prevent confusion. It made me realize how versioning isn’t just about storage, but also about building trust and collaboration in teams. What stood out to me was how these practices make data work more structured and reliable over time.
