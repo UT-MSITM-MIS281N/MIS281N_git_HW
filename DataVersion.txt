@@ -1,3 +1,4 @@
 
+Version Approach: 
 
 It was interesting to learn that storing data efficiently can be achieved by using a gradual versioning method. This method updates new data while preserving previous versions. To access specific information, you filter your query by the version you want to see.
