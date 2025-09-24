@@ -1,0 +1,4 @@
+I was interested in the types of data version control approaches: 
+- Full duplication – store complete copies of datasets each time. Simple, but storage-heavy.
+- Metadata-based (valid_from/valid_to) – efficient for tables, but limited for large or unstructured data.
+- Full DVC systems – Git-like solutions that handle large-scale, structured, and unstructured data efficiently.
