@@ -1,0 +1,4 @@
+I like how the passage connects data versioning to Git concepts like branching, merging, and commits, making it intuitive to understand.
+The emphasis on reproducibility and collaboration stood out, since these are critical challenges in real-world data work.
+I appreciated the practical best practices and examples (like lakeFS) that make the theory actionable.
+Most of all, the focus on governance, efficiency, and teamwork shows that versioning is more than a technical task; it’s cultural too.
